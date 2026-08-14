@@ -37,7 +37,7 @@ python3 scripts/corpus_test.py --n 300 --seed 0
 | Counterexample; not a law | `LoShu.General` |
 | D9 / D60 arithmetic | `LoShu.Vargas` |
 | Corpus rates (~0% law) | `scripts/corpus_test.py` |
-| Methods note | [`PAPER.md`](PAPER.md) |
+| Methods note | [`PAPER.md`](PAPER.md) · release `v0.1.0` |
 
 Worked example date: 24 December 1999 (digits only). Time and place of
 any person are omitted from this tree. Longitudes in `LoShu.Source`
