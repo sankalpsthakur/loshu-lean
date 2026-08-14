@@ -1,0 +1,35 @@
+{
+  "n": 300,
+  "seed": 0,
+  "place": {
+    "lat": 0.0,
+    "lon": 0.0,
+    "note": "reference point, not a birthplace"
+  },
+  "hours_utc": [
+    0.0,
+    6.0,
+    12.0,
+    18.0
+  ],
+  "naive_convergence_rate": 0.0033333333333333335,
+  "complementarity_core_rate": 0.0,
+  "complementarity_core_or_ketu_rate": 0.0,
+  "present_size_hist": {
+    "2": 2,
+    "3": 39,
+    "4": 118,
+    "5": 100,
+    "6": 39,
+    "7": 2
+  },
+  "missing_size_hist": {
+    "2": 2,
+    "3": 39,
+    "4": 100,
+    "5": 118,
+    "6": 39,
+    "7": 2
+  },
+  "claim": "Rates near zero mean neither naive convergence nor complementarity is a law of nativities."
+}

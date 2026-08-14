@@ -1,0 +1,12 @@
+.lake
+*.olean
+*.ilean
+*.trace
+.DS_Store
+export/
+ANALYSIS.md
+scripts/export_pdf.py
+scripts/swisseph_natal.json
+scripts/vargas_d9_d60.json
+*.pyc
+__pycache__/
